@@ -9,6 +9,6 @@
   "author": "João Esperancinha",
   "license": "ISC",
   "dependencies": {
-    "cypress": "^15.0.0"
+    "cypress": "^16.7.0"
   }
 }
